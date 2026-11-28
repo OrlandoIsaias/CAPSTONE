@@ -7,8 +7,8 @@ El proyecto partió con **Kanban** mientras construíamos el incremento base y p
 | Incremento base | 28-08 al 04-10 | Kanban (tablero hasta el 30-09) | Primera versión de los 6 servicios, el frontend y la base de datos | [00_Kanban_IncrementoBase](00_Kanban_IncrementoBase/) |
 | Sprint 1 | 05-10 al 16-10 | Scrum | Seguimiento post-adopción, entrega de teléfonos y pruebas | [01_Sprint_1](01_Sprint_1/) |
 | Sprint 2 | 19-10 al 30-10 | Scrum | Chat de seguimiento y encuestas a 30 y 90 días | [02_Sprint_2](02_Sprint_2/) |
-| Sprint 3 | 02-11 al 13-11 | Scrum | Panel de métricas del refugio y pruebas automatizadas | [03_Sprint_3](03_Sprint_3/) |
-| Sprint 4 | 16-11 al 27-11 | Scrum | App instalable (PWA), informe final y defensa | [04_Sprint_4](04_Sprint_4/) |
+| Sprint 3 | 02-11 al 13-11 | Scrum | Presentación, demo y revisión del proyecto (sin ítems del producto: 0 puntos, sin versión) | [03_Sprint_3](03_Sprint_3/) |
+| Sprint 4 | 16-11 al 27-11 | Scrum | Modelo de datos en 3FN, compatibilidad guardada al postular y pruebas automatizadas (13 de 13 puntos, v1.0.0) | [04_Sprint_4](04_Sprint_4/) |
 
 ## Del Kanban a Scrum
 

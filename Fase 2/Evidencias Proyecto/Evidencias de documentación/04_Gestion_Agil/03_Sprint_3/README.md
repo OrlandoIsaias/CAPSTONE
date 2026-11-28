@@ -1,50 +1,29 @@
-# Sprint 3 · 02-11 al 13-11-2026
+# Sprint 3 · 02-11 al 13-11-2026 · sin versión
 
-> Reconstruido el 27-11-2026 a partir del [README de gestión ágil](../README.md), las notas del Sprint 2 y el historial de Git. No es un acta escrita durante el sprint.
-
-## Planificación
-
-**Foco previsto:** panel de métricas del refugio y pruebas automatizadas.
-
-El foco sale del README de gestión ágil, que se subió al repositorio el 22-11 (`c8afd3f`), después del cierre de este sprint.
-
-### Trabajo candidato
-
-Las [notas del Sprint 2](../02_Sprint_2/S2_09_Release_v0.2.0.md) dejan estos ítems como candidatos. No hay registro de que el equipo los haya comprometido en una Sprint Planning.
-
-| ID | Ítem | Talla · puntos de referencia |
-|---|---|---|
-| #19 | Resumen de resultados de adopción para el refugio (pantalla de métricas) | L · 5 |
-| #24 (parte 2) | Pruebas automatizadas de seguimiento-service y del API Gateway | M · 3 |
-
-| Dato de la planificación | Registro |
-|---|---|
-| Acta, fecha, modalidad y participantes | Sin registro |
-| Capacidad | Sin registro |
-| Puntos comprometidos | Sin registro |
-| Sprint Backlog y responsables | Sin registro |
-
-## Avance
-
-El historial de Git revisado **no tiene commits fechados entre el 02-11 y el 13-11**. Esto no descarta trabajo que no haya quedado en Git, pero no hay evidencia de él en este documento.
-
-- No hay evidencia de avance de la pantalla de métricas; sigue pendiente en el [README del proyecto](../../../../../README.md).
-- No hay commits de pruebas en este período. Las pruebas posteriores se registran en el [Sprint 4](../04_Sprint_4/README.md).
-- La normalización de la base de datos tiene commits del 16-11, por lo que se registra en el Sprint 4.
-- Velocidad: sin registro.
-
-## Documentos del sprint
+**Objetivo:** Preparar la presentación y la demo de HouseFound y revisar el proyecto completo: la app publicada, el código y la documentación.
+**Compromiso:** ningún ítem del Product Backlog (0 puntos). El trabajo del sprint fue académico y no suma puntos.
+**Resultado:** presentación, demo y revisión del proyecto, hechas según lo informado por el equipo. Sin commits: en producción sigue v0.2.0. #24 (partes 1 y 2) pasa al Sprint 4 y #19 sigue en el Product Backlog.
 
 | # | Documento | Archivo | Estado |
 |---|---|---|---|
-| 01 | Product Backlog | [S3_01_Product_Backlog.xlsx](S3_01_Product_Backlog.xlsx) | Pendientes tomados del Sprint 2 |
-| 02 | Criterios de aceptación | [S3_02_Criterios_de_Aceptacion.docx](S3_02_Criterios_de_Aceptacion.docx) | Sin registro |
-| 03 | Sprint Planning | [S3_03_Sprint_Planning.docx](S3_03_Sprint_Planning.docx) | Foco previsto; sin acta |
-| 04 | Sprint Backlog | [S3_04_Sprint_Backlog.xlsx](S3_04_Sprint_Backlog.xlsx) | Candidatos, sin tareas |
-| 05 | Scrumboard | — | Sin registro; no hay capturas |
-| 06 | Burndown Chart | [S3_06_Burndown.xlsx](S3_06_Burndown.xlsx) | Sin datos; no hay gráfico |
-| 07 | Daily Meeting | [S3_07_Daily.xlsx](S3_07_Daily.xlsx) | Sin registro; se muestran los commits por día |
-| 08 | Registro de impedimentos | [S3_08_Registro_Impedimentos.xlsx](S3_08_Registro_Impedimentos.xlsx) | Sin registro |
-| 09 | Release | [S3_09_Release_v0.3.0.md](S3_09_Release_v0.3.0.md) | Sin cambios en Git |
-| 10 | Sprint Review | [S3_10_Sprint_Review.docx](S3_10_Sprint_Review.docx) | Sin reunión registrada |
-| 11 | Sprint Retrospective | [S3_11_Retrospective.docx](S3_11_Retrospective.docx) | Sin registro |
+| 01 | Product Backlog | `S3_01_Product_Backlog.xlsx` | ☑ Estado al 02-11: ningún ítem entra al sprint |
+| 02 | Criterios de aceptación | `S3_02_Criterios_de_Aceptacion.docx` | ☑ No aplica: sin ítems del Product Backlog |
+| 03 | Sprint Planning | `S3_03_Sprint_Planning.docx` | ☑ Objetivo, capacidad y trabajo del sprint; sin acta |
+| 04 | Sprint Backlog | `S3_04_Sprint_Backlog.xlsx` | ☑ 3 tareas sin puntos, hechas |
+| 05 | Scrumboard | — | No aplica: no hubo ítems del Product Backlog que mover |
+| 06 | Burndown Chart | `S3_06_Burndown.xlsx` | ☑ 0 puntos: no se dibuja gráfico |
+| 07 | Daily Meeting | `S3_07_Daily.xlsx` | ☑ Sin registro de dailies |
+| 08 | Registro de impedimentos | `S3_08_Registro_Impedimentos.xlsx` | ☑ 5 impedimentos abiertos que pasan al Sprint 4 |
+| 09 | Release | `S3_09_Release_sin_version.md` | ☑ Sin versión: no se crea el tag v0.3.0 |
+| 10 | Sprint Review | `S3_10_Sprint_Review.docx` | ☑ Objetivo cumplido según el equipo; sin incremento |
+| 11 | Sprint Retrospective | `S3_11_Retrospective.docx` | ☑ Start / Stop / Continue, 5 acciones para el Sprint 4 y estado de las 6 del Sprint 2 |
+
+Todos los documentos están reconstruidos el 28-11-2026 a partir de lo informado por el equipo y el historial de Git, y lo declaran al inicio.
+
+**Métricas:** capacidad 40 días-persona (bruta), 0 puntos comprometidos y 0 terminados.
+
+Evidencia de que no hubo cambios en el código en el período:
+
+```bash
+git log --all --since="2026-11-02 00:00" --until="2026-11-13 23:59" --oneline
+```
